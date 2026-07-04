@@ -1,0 +1,4 @@
+D:\VS\AzureWebApp\publish\wwwroot\index.html
+D:\VS\AzureWebApp\publish\AzureWebApp.runtimeconfig.json
+D:\VS\AzureWebApp\publish\dotnet.js
+D:\VS\AzureWebApp\publish\web.config
